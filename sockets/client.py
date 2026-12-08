@@ -5,10 +5,11 @@ HOTE = "127.0.0.1"
 PORT = 6000
 
 
-
 def ecouter(lignes):
     while True:
         recu = lignes.readline()
+        if recu=="":
+            raise ConnectionResetError
         texte = recu.rstrip()        
         if texte.endswith(">"):
             print(texte, end=" ", flush=True)
