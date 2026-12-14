@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+GUIDE_PERSO_BACKEND.md
+
